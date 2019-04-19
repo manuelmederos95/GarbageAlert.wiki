@@ -2,7 +2,7 @@
 
 ## Ubidtos
 
-https://i.ibb.co/GRdgt9W/image.png
+![Example Front Web](https://i.ibb.co/GRdgt9W/image.png)
 
 ## Blynk
 
