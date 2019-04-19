@@ -1,6 +1,6 @@
 # Welcome to the GarbageAlert wiki!
 
-## Ubidtos
+## Front Web (Ubidots)
 
 ![Example Front Web](https://i.ibb.co/GRdgt9W/image.png)
 
